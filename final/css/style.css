@@ -181,7 +181,6 @@ section.tip-card p {
 }
 
 li::marker {
-    content: "⚡ ";
     color: #17365D;
 }
 
@@ -215,3 +214,31 @@ header a:hover {
     background-color: #F2A93B;
     color: #17365D;
 }
+
+
+.exam-grid {
+    display: grid;
+    grid-template-columns: 1fr;
+    gap: 2rem;
+
+    @media (min-width: 1000px) {
+        grid-template-columns: 1fr 1fr;
+    }
+}
+
+.specialization-grid {
+    display: grid;
+    grid-template-columns: 1fr;
+    gap: 1rem;
+
+    @media (min-width: 1000px) {
+        grid-template-columns: 1fr 1fr 1fr;
+    }
+}
+
+.exam-card {
+    padding: 1rem;
+    border: 2px solid #17365D;
+    border-radius: 15px;
+}
+

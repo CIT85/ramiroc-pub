@@ -242,3 +242,15 @@ header a:hover {
     border-radius: 15px;
 }
 
+
+.plans-figure {
+    max-inline-size: 600px;
+    margin-inline: auto;
+    margin-block: 2rem;
+}
+
+figcaption {
+    font-size: 0.8rem;
+    font-style: italic;
+    text-align: center;
+}

@@ -109,3 +109,11 @@ Essential Public Resources & Links:
 - This makes my code easier to read, understand, and maintain instead of having separate media queries at the bottom of my stylesheet.
 - I used nested media queries inside my .feature-grid, h1, and h2 selectors.
 
+
+## Week 9 Sub Pages
+
+# The why behind the topics
+
+- My first subpage focuses on the FE Electrical and Computer Engineering exam, including the different exam topics and preparation strategies. I chose this topic because I have already passed my FE exam and wanted to expand on the information provided in my Study Tips page.
+- My second subpage focuses on the three PE Electrical and Computer Engineering specializations: Power, Computer Engineering, and Electronics, Controls, and Communications. I chose this topic because I am interested in pursuing my PE license and learning about the different career paths available.
+- The FE exam subpage is linked from my Study Tips page, and the PE specializations subpage is linked from my Resources page. This allows me to keep my original three navigation menu items while expanding the content of my website.

@@ -79,7 +79,7 @@ a {
 }
 
 a:hover {
-    color: #17365D;
+    color: #F2A93B;
     background-color: #17365D;
 }
 
@@ -150,7 +150,7 @@ a:focus {
     background-image: linear-gradient(rgba(0, 0, 0, 0.5), rgba(0, 0, 0, 0.5)), url("../images/electrical.jpg");
     background-size: cover;
     background-position: center top;
-    min-height: 60vh;
+    min-height: 30vh;
     padding-block: 2rem;
 }
 
@@ -209,4 +209,9 @@ header a:hover {
     @media (min-width: 1000px) {
         grid-template-columns: 1fr 1fr;
     }
+}
+
+.primary-header nav a.active-page {
+    background-color: #F2A93B;
+    color: #17365D;
 }

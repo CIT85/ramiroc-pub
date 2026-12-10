@@ -254,3 +254,17 @@ figcaption {
     font-style: italic;
     text-align: center;
 }
+
+.compact-hero {
+    background-image: linear-gradient(rgba(0, 0, 0, 0.5), rgba(0, 0, 0, 0.5)), url("../images/study.jpg");
+    background-size: cover;
+    background-position: center;
+    min-height: 15vh;
+    padding-block: 1rem;
+}
+
+.compact-hero p {
+    color: white;
+    font-size: 1.5rem;
+    text-align: center;
+}
